@@ -45,4 +45,6 @@ There are no tests or linters. Verify API changes with curl or at http://localho
 
 When building anything new here, use the `build-together` skill (`.claude/skills/build-together/SKILL.md`): agree on a structure first, build one step at a time, and have the user explain each step back before moving on.
 
+To review what was last pushed, use the `code-reviewer` subagent (`.claude/agents/code-reviewer.md`). It runs on Sonnet 5 at low effort and only reads and reports.
+
 README.md is the API reference. When you add or change an endpoint, update its table and its curl/fetch examples there.
