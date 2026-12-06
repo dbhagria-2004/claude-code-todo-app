@@ -41,4 +41,8 @@ There are no tests or linters. Verify API changes with curl or at http://localho
 
 **Frontend (`frontend/src/`):** `api.js` is the only file that calls `fetch`. `App.jsx` routes every mutation through `run()`, which performs the call and then reloads the full list from `GET /api/todos`.
 
+## Working style
+
+When building anything new here, use the `build-together` skill (`.claude/skills/build-together/SKILL.md`): agree on a structure first, build one step at a time, and have the user explain each step back before moving on.
+
 README.md is the API reference. When you add or change an endpoint, update its table and its curl/fetch examples there.
